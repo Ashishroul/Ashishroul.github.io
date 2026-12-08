@@ -1,15 +1,15 @@
 {
   "files": {
     "main.css": "/static/css/main.dc4d6ff2.css",
-    "main.js": "/static/js/main.d3738bd1.js",
+    "main.js": "/static/js/main.657c9375.js",
     "static/media/Overstock.png": "/static/media/Overstock.0e44f548748d7cfa26d3.png",
     "static/media/Yourpharma.png": "/static/media/Yourpharma.93ef4365f7b74cc9ee4b.png",
     "static/media/autopart.png": "/static/media/autopart.10f65550b0849d156391.png",
     "static/media/handsanitizer.png": "/static/media/handsanitizer.3fc2dfeaf7d89a139d80.png",
     "static/media/ProfilePic.jpg": "/static/media/ProfilePic.4c17745bd4db84272faf.jpg",
+    "static/media/Ashish-Roul-Resume.pdf": "/static/media/Ashish-Roul-Resume.9fa91dd34de333de81c6.pdf",
     "static/media/css.png": "/static/media/css.4c132d518acbd3ad94c6.png",
     "static/media/Vercel.png": "/static/media/Vercel.fd61b9b83d69243486a9.png",
-    "static/media/Ashish-Roul-Resume.pdf": "/static/media/Ashish-Roul-Resume.21ef23b779e4d64c82d4.pdf",
     "static/media/cypress.png": "/static/media/cypress.3ec6291e292175954557.png",
     "static/media/html.png": "/static/media/html.9b674892ef5960bafca3.png",
     "static/media/react.png": "/static/media/react.44319306359c7112276d.png",
@@ -17,10 +17,10 @@
     "static/media/Black Pink Bold Elegant Monogram Personal Brand Logo (1).png": "/static/media/Black Pink Bold Elegant Monogram Personal Brand Logo (1).5a4f982b03aa683ac67f.png",
     "index.html": "/index.html",
     "main.dc4d6ff2.css.map": "/static/css/main.dc4d6ff2.css.map",
-    "main.d3738bd1.js.map": "/static/js/main.d3738bd1.js.map"
+    "main.657c9375.js.map": "/static/js/main.657c9375.js.map"
   },
   "entrypoints": [
     "static/css/main.dc4d6ff2.css",
-    "static/js/main.d3738bd1.js"
+    "static/js/main.657c9375.js"
   ]
 }
